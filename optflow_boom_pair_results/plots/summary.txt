@@ -1,0 +1,9 @@
+16 pairs read from /scratch/naouasal/chipyard/tests/optflow_boom_pair_results
+
+metric                    mean           min           max
+count                    14751         12229         18819
+cycles               9.216e+06    8.8536e+06    9.3478e+06
+instret             4.5628e+06    4.5628e+06    4.5628e+06
+ipc                    0.49517       0.48811       0.51536
+dcache_miss              29238         29185         29289
+dcache_release           21074         21064         21090
